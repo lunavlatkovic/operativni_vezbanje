@@ -1,0 +1,10 @@
+Ovo je prva linija teksta u fajlu
+Ovo je druga linija koju nit stampa
+Treca linija polako izlazi na ekran
+Cetvrta linija ide lagano
+Peta linija i tako dalje
+Sesta linija za testiranje semafora
+Sedma linija totalno opusteno
+Osma linija krece
+Deveta linija skoro kraj
+Deseta linija je poslednja
