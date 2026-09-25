@@ -1,0 +1,22 @@
+Zadatak 1. Korišćenjem programskog jezika C napisati Linux program koji simulira rad frizerskog salona 
+sa jednim frizerom i čekaonicom sa ograničenim brojem stolica. Broj stolica u čekaonici S i 
+ukupan broj mušterija N zadaju se kao argumenti komandne linije. Program kreira jednu nit koja predstavlja frizera 
+i N niti od kojih svaka predstavlja jednu mušteriju.
+
+Svaka mušterija dolazi u salon u slučajnom trenutku (pauza [0, 2] sekunde nakon startovanja) i:
+
+-ako je frizer slobodan, odmah seda na frizersku stolicu i frizer počinje da je šiša,
+-ako je frizer zauzet, a u čekaonici ima slobodnih stolica, seda da čeka i ispisuje: Mušterija X čeka (u čekaonici: Y/S),
+-ako je frizer zauzet i sve stolice u čekaonici su zauzete, odlazi bez šišanja i ispisuje: 
+    Mušterija X otišla - nema mesta,
+-na početku šišanja ispisuje: Mušterija X se sisa, a po završetku: Mušterija X završila.
+
+Frizer, kada nema mušterija, spava (ispisuje Frizer spava); 
+kada mušterija stigne, budi se, šiša je slučajno odabrano vreme [1, 3] sekunde, 
+a zatim poziva sledeću mušteriju iz čekaonice redosledom dolaska (FIFO). 
+Kada su sve mušterije obSlužene ili otišle, frizer završava rad.
+
+Glavna nit čeka da se sve niti završe i na kraju ispisuje: ukupan broj ošišanih mušterija, 
+ukupan broj mušterija koje su otišle bez šišanja i maksimalan broj mušterija koje su istovremeno 
+bile u čekaonici. Sinhronizaciju realizovati isključivo 
+korišćenjem pthread_mutex_t i pthread_cond_t (bez semafora). (25 poena)
