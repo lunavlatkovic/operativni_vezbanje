@@ -1,0 +1,14 @@
+Zadatak 1. Korišćenjem programskog jezika C napisati Linux program 
+koji sadrži bafer u koji se mogu smestiti četiri integer broja. 
+Zasebna nit periodično generiše četiri slučajna broja (u opsegu od 0 do 99) 
+i upisuje ih u ovaj bafer. 
+Kada se u baferu nađe novi skup brojeva glavna nit (main funkcija) 
+treba da odredi da li je zbir generisanih brojeva manji od 50 i odštampa adekvatnu poruku 
+na standardnom izlazu. Ovaj postupak generisanja skupa od četiri broja i ispisivanje odgovarajućih poruka 
+treba da se ponavlja dok zbir generisanih brojeva ne bude veći od 250. (25 poena)
+
+Zadatak 2. Korišćenjem programskog jezika C kreirati Linux program koji kreira dodatni proces 
+sa kojim komunicira korišćenjem datavoda. Roditeljski proces generiše slučajne brojeve 
+u opsegu od 00 do 99 i šalje ih putem datavoda procesu detetu. 
+Proces dete na ekranu treba da odštampa samo brojeve koje dobije preko datavoda a koji su parni. 
+U slučaju broja koji je neparan ne štampa ništa. Proces se završava kada uzastopno generišu 3 neparna broja. (25 poena)
