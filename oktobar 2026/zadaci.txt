@@ -29,3 +29,12 @@ Proces dete otvara tu tekstualnu datoteku i traži linije u kojima se javlja klj
 Proces dete nakon obrađene svake linije procesu roditelju vraća redni broj linije i broj pojavljivanja ključne reči. 
 Smatrati da linija sadrži maksimalno 80 karaktera. (25 poena)
 
+Zadatak 3. Korišćenjem programskog jezika C napisati Linux program u kome procesi komuniciraju korišćenjem System V redova poruka.
+Proces roditelj kreira dva procesa deteta čiji su programi implementirani u posebnim fajlovima 
+i pokrecu se korišćenjem execv/execl naredbe. Korisnik unosi jednu reč dužine najviše 9 karaktera. 
+Proces roditelj proverava da li se uneta reč sastoji isključivo od cifara. Ukoliko je uneta reč broj, 
+prosleđuje je prvom procesu, koji njegovu vrednost dodaje ukupnoj sumi svih prethodno primljenih brojeva 
+i ispisuje broj i trenutnu sumu na standardnom izlazu. Ukoliko unos nije broj, prosleđuje ga drugom procesu, 
+koji reč ispisuje na standardnom izlazu i upisuje u fajl reci.txt, dodajući nakon svake reči blanko znak bez 
+prelaska u novi red. Komunikacija se ponavlja sve dok korisnik ne unese 0, nakon čega oba procesa deteta završavaju rad, 
+a zatim završava i proces roditelj. (25 poena)
