@@ -20,3 +20,12 @@ Glavna nit čeka da se sve niti završe i na kraju ispisuje: ukupan broj ošiša
 ukupan broj mušterija koje su otišle bez šišanja i maksimalan broj mušterija koje su istovremeno 
 bile u čekaonici. Sinhronizaciju realizovati isključivo 
 korišćenjem pthread_mutex_t i pthread_cond_t (bez semafora). (25 poena)
+
+
+Zadatak 2. Korišćenjem programskog jezika C napisati Linux program koji kreira dodatni proces dete. 
+Proces roditelj sa tastature učitava putanju do tekstualne datoteke i jednu ključnu reč, 
+nakon čega korišćenjem datavoda procesu detetu šalje tu putanju do tekstualne datoteke i ključnu reč. 
+Proces dete otvara tu tekstualnu datoteku i traži linije u kojima se javlja kljucna rec i koliko puta. 
+Proces dete nakon obrađene svake linije procesu roditelju vraća redni broj linije i broj pojavljivanja ključne reči. 
+Smatrati da linija sadrži maksimalno 80 karaktera. (25 poena)
+

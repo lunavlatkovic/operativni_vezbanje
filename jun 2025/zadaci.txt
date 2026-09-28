@@ -12,3 +12,14 @@ sa kojim komunicira korišćenjem datavoda. Roditeljski proces generiše slučaj
 u opsegu od 00 do 99 i šalje ih putem datavoda procesu detetu. 
 Proces dete na ekranu treba da odštampa samo brojeve koje dobije preko datavoda a koji su parni. 
 U slučaju broja koji je neparan ne štampa ništa. Proces se završava kada uzastopno generišu 3 neparna broja. (25 poena)
+
+Zadatak 3. Korišćenjem programskog jezika C napisati Linux program koji kreira dva dodatna procesa deteta. 
+Roditeljski proces komunicira sa dodatna dva procesa preko jednog reda poruka tako što šalje podatke o studentima. 
+Korisnik za svakog studenta unosi broj indeksa, ime i prezime. 
+Proces roditelj te podatke šalje preko reda poruka odgovarajućem procesu detetu 
+i to tako da ukoliko je uneti broj indeksa manji od 17000, student je iz stare akreditacije 
+i šalje se prvom procesu detetu a ako je veći ili jednak od 17000 student studira po novoj akreditaciji 
+i šalje se drugom procesu detetu. Svaki od procesa na prijemnoj strani upisuju primljene podatke u novi red 
+tekstualnih fajlova nova_akreditacija.txt i stara_akreditacija.txt respektivno. 
+Nakon što je korisnik uneo broj indeksa 10000 komunikacija se završava i oba procesa deteta štampaju broj 
+primljenih studenata na standardnom izlazu. (25 poena)

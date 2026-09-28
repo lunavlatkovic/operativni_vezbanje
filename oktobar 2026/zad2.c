@@ -96,6 +96,10 @@ int main(){
             write(pd2[1], &rez, sizeof(struct Rezultat));
         }
 
+        //saljemo za kraj -1 da znamo da nema vise redova i da je kraj fajla
+        struct Rezultat kraj={-1, -1};
+        write(pd2[1], &kraj, sizeof(struct Rezultat));
+
         fclose(f);
         close(pd1[0]);
         close(pd2[1]);
