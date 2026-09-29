@@ -23,3 +23,8 @@ i šalje se drugom procesu detetu. Svaki od procesa na prijemnoj strani upisuju 
 tekstualnih fajlova nova_akreditacija.txt i stara_akreditacija.txt respektivno. 
 Nakon što je korisnik uneo broj indeksa 10000 komunikacija se završava i oba procesa deteta štampaju broj 
 primljenih studenata na standardnom izlazu. (25 poena)
+
+Zadatak 4. Korišćenjem programskog jezika C napisati Linux program koji u zadatom direktorijumu 
+(kao ulazni argument programa zadaje se apsolutna putanja do direktorijuma) i njegovim poddirektorijumima 
+(maksimalno do nivoa N koji zadaje korisnik kao drugi argument prilikom startovanja programa) određuje i štampa 
+naziv najmanje regularne datoteke veće od 1kB koja sadrži ekstenziju .txt. (25 poena)

@@ -38,3 +38,8 @@ i ispisuje broj i trenutnu sumu na standardnom izlazu. Ukoliko unos nije broj, p
 koji reč ispisuje na standardnom izlazu i upisuje u fajl reci.txt, dodajući nakon svake reči blanko znak bez 
 prelaska u novi red. Komunikacija se ponavlja sve dok korisnik ne unese 0, nakon čega oba procesa deteta završavaju rad, 
 a zatim završava i proces roditelj. (25 poena)
+
+Zadatak 4. Korišćenjem programskog jezika C napisati Linux program koji u zadatom direktorijumu i svim njegovim 
+poddirektorijumima prebrojava objekte po tipu i za svaki tip ispisuje broj objekata i njihovu ukupnu veličinu u 
+bajtovima: obične datoteke, direktorijume i simboličke veze. Putanja do direktorijuma prosleđuje se programu kao 
+argument komandne linije. (25 poena)
