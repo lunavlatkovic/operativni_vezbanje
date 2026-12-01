@@ -1,0 +1,29 @@
+Zadatak 1. 
+Korišćenjem programskog jezika C napisati Linux program koji simulira saobraćaj preko uskog jednosmernog mosta. 
+Preko mosta vozila mogu da prelaze iz dva smera – sa leve i sa desne obale – ali zbog širine mosta u jednom 
+trenutku na njemu smeju da budu samo vozila koja idu u istom smeru (vozila iz suprotnih smerova ne smeju istovremeno 
+biti na mostu jer bi došlo do sudara). Broj vozila N zadaje se kao argument komandne linije. 
+Program kreira N dodatnih niti, pri čemu svaka nit predstavlja jedno vozilo kome se smer dodeljuje slučajno pri kreiranju.
+Svako vozilo:   
+pokušava da uđe na most, a ako se na mostu nalaze vozila iz suprotnog smera čeka dok se most ne isprazni,   
+pri ulasku ispisuje poruku: Vozilo X (smer L->D) ušlo na most (trenutno na mostu: K),   
+„prelazi” most slučajno odabrano vreme u opsegu [1, 2] sekunde,  
+pri izlasku ispisuje poruku: Vozilo X (smer L->D) prešlo most. 
+  
+Više vozila istog smera sme istovremeno biti na mostu. Rešenje mora da spreči sudar (dva suprotna smera na mostu). 
+Glavna nit čeka da sva vozila pređu most i na kraju ispisuje maksimalan broj vozila koja su istovremeno bila na 
+mostu i ukupan broj prelazaka po svakom smeru.
+
+Zadatak 2. Korišćenjem programskog jezika C napisati Linux program u kome korisnik sa tastature unosi rečenicu, 
+nakon čega glavni program kreira jedan dodatni proces. Glavni proces reči unete rečenice jednu po jednu šalje 
+datavodom drugom procesu. Drugi proces za svaku primljenu reč broji pojavljivanje cifara i prvom procesu 
+korišćenjem datavoda vraća broj cifara. Prvi proces kada primi taj broj od drugog procesa na ekranu štampa: „Reč
+ <reč> ima <N> cifara.“ i zatim šalje narednu reč. (25 poena)
+
+ Zadatak 3. Korišćenjem programskog jezika C napisati Linux program u kome procesi komuniciraju korišćenjem 
+ System V redova poruka. Proces roditelj kreira dva procesa deteta čiji su programi implementirani u posebnim 
+ fajlovima i pokreću se korišćenjem execv/execl naredbe. Korisnik unosi ceo broj, a zatim broj 1 ili 2 kojim određuje 
+ kom procesu se podatak šalje. Prvi proces određuje zbir cifara primljenog broja i rezultate ispisuje na standardnom 
+ izlazu. Drugi proces primljeni broj upisuje u novi red fajla, dodaje ga sumi svih prethodnih primljenih brojeva i nakon 
+ svakog prijema ispisuje trenutnu sumu. Komunikacija se ponavlja sve dok korisnik ne unese broj 0, nakon čega oba 
+ procesa deteta, a zatim i proces roditelj, završavaju rad. (25 poena)
