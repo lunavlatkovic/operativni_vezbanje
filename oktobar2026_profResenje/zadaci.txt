@@ -1,0 +1,41 @@
+Zadatak 1. Koriscenjem programskog jezika C napisati Linux program koji simulira rad frizerskog
+salona sa jednim frizerom i cekaonicom sa ogranicenim brojem stolica. Broj stolica u cekaonici S
+i ukupan broj musterija N zadaju se kao argumenti komandne linije. Program kreira jednu nit koja
+predstavlja frizera i N niti od kojih svaka predstavlja jednu musteriju.
+Svaka musterija dolazi u salon u slucajnom trenutku (pauza [0, 2] sekunde nakon startovanja) i:
+ako je frizer slobodan, odmah seda na frizersku stolicu i frizer pocinje da je sisa,
+ako je frizer zauzet, a u cekaonici ima slobodnih stolica, seda da ceka i ispisuje: Musterija X
+ceka (u cekaonici: Y/S),
+ako je frizer zauzet i sve stolice u cekaonici su zauzete, odlazi bez sisanja i ispisuje:
+Musterija X otisla - nema mesta,
+na pocetku sisanja ispisuje: Musterija X se sisa, a po zavrsetku: Musterija X zavrsila.
+Frizer, kada nema musterija, spava (ispisuje Frizer spava); kada musterija stigne, budi se, sisa
+je slucajno odabrano vreme [1, 3] sekunde, a zatim poziva sledecu musteriju iz cekaonice
+redosledom dolaska (FIFO). Kada su sve musterije ili obsluzene ili otisle, frizer zavrsava rad.
+Glavna nit ceka da se sve niti zavrse i na kraju ispisuje: ukupan broj osisanih musterija,
+ukupan broj musterija koje su otisle bez sisanja i maksimalan broj musterija koje su istovremeno
+bile u cekaonici. Sinhronizaciju realizovati iskljucivo koriscenjem pthread_mutex_t i
+pthread_cond_t (bez semafora) (25 poena)
+
+Zadatak 2. Koriscenjem programskog jezika C napisati Linux program koji kreira dodatni proces
+dete. Proces roditelj sa tastature ucitava putanju do tekstualne datoteke i jednu kljucnu rec,
+nakon cega koriscenjem datavoda procesu detetu salje tu putanju do tekstualne datoteke i kljucnu
+rec. Proces dete otvara tu tekstualnu datoteku i trazi linije u kojima se javlja kljucna rec i
+koliko puta. Proces dete nakon obradjene svake linije procesu roditelju vraca redni broj linije
+i broj pojavljivanja kljucne reci. Smatrati da linija sadrzi maksimalno 80 karaktera. (25 poena)
+
+Zadatak 3. Koriscenjem programskog jezika C napisati Linux program u kome procesi komuniciraju
+koriscenjem System V redova poruka. Proces roditelj kreira dva procesa deteta ciji su programi
+implementirani u posebnim fajlovima i pokrecu se koriscenjem execv/execl naredbe. Korisnik unosi
+jednu rec duzine najvise 9 karaktera. Proces roditelj proverava da li se uneta rec sastoji
+iskljucivo od cifara. Ukoliko je uneta rec broj, prosledjuje je prvom procesu, koji njegovu
+vrednost dodaje ukupnoj sumi svih prethodno primljenih brojeva i ispisuje broj i trenutnu sumu
+na standardnom izlazu. Ukoliko unos nije broj, prosledjuje ga drugom procesu, koji rec ispisuje
+na standardnom izlazu i upisuje u fajl reci.txt, dodajuci nakon svake reci blanko znak bez
+prelaska u novi red. Komunikacija se ponavlja sve dok korisnik ne unese 0, nakon cega oba
+procesa deteta zavrsavaju rad, a zatim zavrsava i proces roditelj. (25 poena)
+
+Zadatak 4. Koriscenjem programskog jezika C napisati Linux program koji u zadatom direktorijumu
+i svim njegovim poddirektorijumima prebrojava objekte po tipu i za svaki tip ispisuje broj
+objekata i njihovu ukupnu velicinu u bajtovima: obicne datoteke, direktorijume i simbolicke
+veze. Putanja do direktorijuma prosledjuje se programu kao argument komandne linije. (25 poena)

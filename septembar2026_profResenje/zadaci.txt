@@ -27,3 +27,9 @@ korišćenjem datavoda vraća broj cifara. Prvi proces kada primi taj broj od dr
  izlazu. Drugi proces primljeni broj upisuje u novi red fajla, dodaje ga sumi svih prethodnih primljenih brojeva i nakon 
  svakog prijema ispisuje trenutnu sumu. Komunikacija se ponavlja sve dok korisnik ne unese broj 0, nakon čega oba 
  procesa deteta, a zatim i proces roditelj, završavaju rad. (25 poena)
+
+Zadatak 4. Koriscenjem programskog jezika C napisati Linux program koji u zadatom direktorijumu
+i svim njegovim poddirektorijumima pronalazi sve datoteke sa zadatom ekstenzijom, ispisuje
+njihove pune putanje i velicine, a na kraju ukupan broj takvih datoteka i njihovu ukupnu
+velicinu u bajtovima. Putanja do direktorijuma i ekstenzija prosledjuju se programu kao
+argumenti komandne linije. (25 poena)
